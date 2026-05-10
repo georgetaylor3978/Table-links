@@ -16,5 +16,11 @@
         "category":  "Health",
         "name":  "Influenza Hospitalizations (CDC)",
         "description":  "Laboratory-Confirmed Influenza Hospitalizations. Select for 2019 to 2022"
+    },
+    {
+        "link":  "https://www.youtube.com/watch?v=x4UzxD1PdUg\u0026t=300s",
+        "category":  "Housing",
+        "name":  "Canada Housing Ponzi",
+        "description":  "Canada\u0027s 20 year housing bubble"
     }
 ]

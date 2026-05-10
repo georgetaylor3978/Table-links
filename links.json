@@ -6,15 +6,15 @@
         "description":  "UN Replacement Migration Policy"
     },
     {
-        "link":  "https://www.youtube.com/watch?v=Ybk0SkpRjH4",
-        "category":  "Other",
-        "name":  "Testing",
-        "description":  "Testing"
-    },
-    {
         "link":  "https://miscpostsofmine.substack.com/",
         "category":  "Other",
         "name":  "Charts, Charts, Charts",
         "description":  "Charts, Charts, Charts"
+    },
+    {
+        "link":  "https://gis.cdc.gov/grasp/fluview/FluHospChars.html",
+        "category":  "Health",
+        "name":  "Influenza Hospitalizations (CDC)",
+        "description":  "Laboratory-Confirmed Influenza Hospitalizations. Select for 2019 to 2022"
     }
 ]

@@ -28,5 +28,11 @@
         "category":  "Immigration",
         "name":  "Personal Remittance, Paid (World Bank)",
         "description":  "This is money flowing out of Canada, sent by people living/working in Canada back to family, friends, or entities in other countries."
+    },
+    {
+        "link":  "https://data.worldbank.org/indicator/BM.TRF.PWKR.CD.DT?locations=CA\u0026name_desc=false",
+        "category":  "Capital",
+        "name":  "Personal Remittance, Paid (World Bank)",
+        "description":  "This is money flowing out of Canada, sent by people living/working in Canada back to family, friends, or entities in other countries."
     }
 ]

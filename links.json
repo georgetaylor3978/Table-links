@@ -1,35 +1,5 @@
 ﻿[
     {
-        "link":  "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/unpd-egm_200010_un_2001_replacementmigration.pdf",
-        "category":  "Population",
-        "name":  "Replacement Migration",
-        "description":  "UN Replacement Migration Policy"
-    },
-    {
-        "link":  "https://miscpostsofmine.substack.com/",
-        "category":  "Other",
-        "name":  "Charts, Charts, Charts",
-        "description":  "Charts, Charts, Charts"
-    },
-    {
-        "link":  "https://gis.cdc.gov/grasp/fluview/FluHospChars.html",
-        "category":  "Health",
-        "name":  "Influenza Hospitalizations (CDC)",
-        "description":  "Laboratory-Confirmed Influenza Hospitalizations. Select for 2019 to 2022"
-    },
-    {
-        "link":  "https://www.youtube.com/watch?v=x4UzxD1PdUg\u0026t=300s",
-        "category":  "Housing",
-        "name":  "Canada Housing Ponzi",
-        "description":  "Canada\u0027s 20 year housing bubble"
-    },
-    {
-        "link":  "https://data.worldbank.org/indicator/BM.TRF.PWKR.CD.DT?locations=CA\u0026name_desc=false",
-        "category":  "Immigration",
-        "name":  "Personal Remittance, Paid (World Bank)",
-        "description":  "This is money flowing out of Canada, sent by people living/working in Canada back to family, friends, or entities in other countries."
-    },
-    {
         "link":  "https://data.worldbank.org/indicator/BM.TRF.PWKR.CD.DT?locations=CA\u0026name_desc=false",
         "category":  "Capital",
         "name":  "Personal Remittance, Paid (World Bank)",
@@ -40,5 +10,29 @@
         "category":  "Crime",
         "name":  "Correctional Services  Dashboard",
         "description":  "Government of Canada Dashboard"
+    },
+    {
+        "link":  "https://gis.cdc.gov/grasp/fluview/FluHospChars.html",
+        "category":  "Health",
+        "name":  "Influenza Hospitalizations (CDC)",
+        "description":  "Laboratory-Confirmed Influenza Hospitalizations. Select for 2019 to 2022"
+    },
+    {
+        "link":  "https://www.youtube.com/watch?v=x4UzxD1PdUg\u0026t=300s",
+        "category":  "Housing",
+        "name":  "Housing Bubble?",
+        "description":  "Canada\u0027s 20 year housing bubble"
+    },
+    {
+        "link":  "https://www.un.org/development/desa/pd/sites/www.un.org.development.desa.pd/files/unpd-egm_200010_un_2001_replacementmigration.pdf",
+        "category":  "Population",
+        "name":  "Replacement Migration",
+        "description":  "UN Replacement Migration Policy"
+    },
+    {
+        "link":  "https://data.worldbank.org/indicator/BM.TRF.PWKR.CD.DT?locations=CA\u0026name_desc=false",
+        "category":  "Population",
+        "name":  "Personal Remittance, Paid (World Bank)",
+        "description":  "This is money flowing out of Canada, sent by people living/working in Canada back to family, friends, or entities in other countries."
     }
 ]
